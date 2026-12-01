@@ -1,0 +1,12 @@
+{
+  "name": "scoj",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-11-30",
+  "d1_databases": [
+    {
+      "binding": "scoj_db",
+      "database_name": "scoj-db",
+      "database_id": "047a01c0-2efa-4588-9500-c3862d6e4c9b"
+    }
+  ]
+}
